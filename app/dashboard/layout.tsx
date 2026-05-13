@@ -1,0 +1,14 @@
+import SideNav from '@/app/ui/dashboard/sidenav';
+
+// layout.tsx is a special file that is used to create UI that is shared by multiple pages
+
+export default function Layout({ children }: { children: React.ReactNode }) {
+    return (
+        <div className="flex h-screen flex-col md:flex-row md:overflow-hidden">
+            <div className="w-full flex-none md:w-64">
+                <SideNav />
+            </div>
+            <div className="grow p-6 md:overflow-y-auto md:p-12">{children}</div>
+        </div>
+    );
+}
